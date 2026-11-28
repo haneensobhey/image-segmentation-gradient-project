@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Image Segmentation Using Gradient-Based Edge Detection
 
 A modular Digital Image Processing project that studies Sobel, Prewitt, and Laplacian of Gaussian (LoG) edge detection, and how preprocessing, noise, denoising, and histogram equalization affect the resulting edge maps.
@@ -94,3 +95,5 @@ Three binary edge maps, comparison visualization, optional metric CSV, and a fin
 - Metric scores require aligned, meaningful ground-truth boundaries.
 - GUI controls currently use simple defaults; richer parameter widgets and side-by-side previews are team extension tasks.
 - Dataset selection and final experimental protocol require team approval.
+
+# image-segmentation-gradient-project

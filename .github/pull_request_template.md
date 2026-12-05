@@ -1,32 +1,17 @@
-## Contributor
-- Actual member name:
-- Task ID:
-- Branch:
-
 ## Summary
-Describe the change and why it is needed.
+<!-- What does this pull request change and why? -->
 
-## Files changed
-List exact paths.
+## Ownership and scope
+- [ ] Changes stay within assigned module(s), or affected owners approved the change.
+- [ ] Shared interface changes are recorded in the contract changelog.
 
-## Tests performed
+## Validation
 - [ ] `python -m pytest -q`
-- [ ] Relevant targeted tests
-- [ ] Manual check (if GUI or file output)
-- Test output/evidence:
+- [ ] CLI checked with a permitted sample image (if relevant).
+- [ ] GUI manually checked on a desktop (if relevant).
+- [ ] No virtual environments, private data, credentials, or generated outputs are included.
 
-## Contract compliance
-- [ ] Public signatures and return keys unchanged, or approved change linked below.
-- [ ] Input shape/dtype/range validated.
-- [ ] Output follows contract.
-- [ ] Input is not unexpectedly mutated.
-- [ ] No machine-specific paths or unnecessary dependencies.
-- [ ] English docstrings/comments included.
+## Evidence
+<!-- Add screenshots, plots, test output, or a short explanation. -->
 
-## Contract change (if applicable)
-Issue / approval / changelog entry:
-
-## Reviewer checklist
-- [ ] Ownership boundaries respected.
-- [ ] Tests pass.
-- [ ] Documentation matches code.
+## Follow-up / known limitations
